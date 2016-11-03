@@ -1,0 +1,1 @@
+참조 : http://sqa.stackexchange.com/questions/14180/selenium-and-its-ability-to-do-integration-testing

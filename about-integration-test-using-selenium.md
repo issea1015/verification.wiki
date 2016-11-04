@@ -8,3 +8,4 @@
 참조 : http://stackoverflow.com/questions/15496856/failsafe-tests-results-in-sonar
 ## Report generator and Report format
 참조 : http://docs.sonarqube.org/display/PLUG/Code+Coverage+by+Unit+Tests+for+Java+Project
+> depth 1 : Prerequisites

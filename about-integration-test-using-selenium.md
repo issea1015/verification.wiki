@@ -3,3 +3,6 @@
 
 #  code coveragy by UI test
 참조 : http://www.sonarqube.org/measure-coverage-by-integration-tests-with-sonar-updated/
+
+# integration(includes UI) test result in sonarQube report
+참조 : http://stackoverflow.com/questions/15496856/failsafe-tests-results-in-sonar

@@ -3,5 +3,6 @@
 # testCase를 분류할 수 있는 기준들
 
 + 기대 결과
+
 >+ alert
 >+ page 이동
